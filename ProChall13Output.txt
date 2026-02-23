@@ -1,0 +1,4 @@
+Enter meal amount: $50
+The tax is: $3.38
+The tip is: $10.00
+The meal cost with tax and tip is: $63.38

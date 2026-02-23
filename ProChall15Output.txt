@@ -1,0 +1,5 @@
+Enter the number of shares: 600
+Enter the price per share: 21.77
+Stock cost: $13062.00
+Commission: $261.24
+Total paid: $13323.24

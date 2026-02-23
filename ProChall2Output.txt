@@ -1,0 +1,5 @@
+Enter your first name: Michael
+Enter your middle name: James
+Enter your last name: Rappaport
+My name is: Michael James Rappaport
+My initials are: MJR
